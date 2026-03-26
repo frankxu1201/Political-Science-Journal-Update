@@ -261,5 +261,7 @@ The script includes several text-processing steps to ensure clean PDF output:
 ## Author
 
 **Yifan (Frank) Xu**
+
 Washington University in St. Louis
+
 frank.x@wustl.edu
